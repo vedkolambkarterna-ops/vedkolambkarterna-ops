@@ -1,17 +1,28 @@
 # Ved Mukund Kolambkar
 
-I build tools for security analysts. My projects explore how to spot suspicious login patterns, explain why records match, and decide which risks to address first.
+[Security portfolio](https://vedkolambkarterna-ops.github.io/) · [Interactive SOC case](https://vedkolambkarterna-ops.github.io/soc.html) · [Open-source contributions](https://github.com/search?q=author%3Avedkolambkarterna-ops+is%3Apr&type=pullrequests)
 
-I’m completing an M.Sc. in Enterprise and IT Security at Hochschule Offenburg in Germany. My thesis explored identity correlation using graph neural networks. I hold CEH v13 and am looking for junior roles in security operations, security engineering, or GRC.
+I build tools to help analysts prioritize alerts and explain security decisions. I’m completing an M.Sc. in Enterprise and IT Security at Hochschule Offenburg in Germany. I hold CEH v13 and am open to junior roles in security operations, security engineering and GRC.
 
 ## Selected projects
 
-| Project | What to try |
+| Code and tests | Interactive example |
 | --- | --- |
-| [SOC Log Analyzer](https://github.com/vedkolambkarterna-ops/soc-log-analyzer) | Run the synthetic login data and see how a successful login changes the priority of repeated failures. |
-| [OSINT Entity Resolution](https://github.com/vedkolambkarterna-ops/osint-entity-resolution) | Compare fictional records and inspect how aliases, organizations, and shared topics affect the match score. |
-| [GRC Risk Register](https://github.com/vedkolambkarterna-ops/grc-risk-register) | Change a risk’s likelihood in the sample CSV and compare its priority before and after mitigation. |
-| [CRA Ready EU](https://github.com/vedkolambkarterna-ops/cra-ready-eu) | Explore a local toolkit for product teams preparing for the EU Cyber Resilience Act. |
+| [SOC Log Analyzer](https://github.com/vedkolambkarterna-ops/soc-log-analyzer) | [When does a successful login deserve review?](https://vedkolambkarterna-ops.github.io/soc.html) |
+| [OSINT Entity Resolution](https://github.com/vedkolambkarterna-ops/osint-entity-resolution) | [How much evidence supports a match?](https://vedkolambkarterna-ops.github.io/osint.html) |
+| [GRC Risk Register](https://github.com/vedkolambkarterna-ops/grc-risk-register) | [Which risk should the team address first?](https://vedkolambkarterna-ops.github.io/grc.html) |
+| [Cloud IAM Auditor](https://github.com/vedkolambkarterna-ops/cloud-iam-auditor) | [What does a narrower role grant leave behind?](https://vedkolambkarterna-ops.github.io/cloud.html) |
+| [AI Safety Evaluator](https://github.com/vedkolambkarterna-ops/ai-safety-evaluator) | [Why can precision fall while recall holds steady?](https://vedkolambkarterna-ops.github.io/ai.html) |
+| [CRA Ready EU](https://github.com/vedkolambkarterna-ops/cra-ready-eu) | [Build a sample evidence plan](https://vedkolambkarterna-ops.github.io/cra-ready-eu/) |
+
+## Research
+
+My master’s thesis, *AI Powered OSINT for Threat Detection in Enterprise Environments*, explored how analysts can prioritize public threat signals. It combined language processing, retrieval-augmented generation and anomaly detection with checks on source authenticity. The evaluation used three simulated scenarios based on reported incidents.
+
+## Open-source pull requests
+
+- [OpenSSF Scorecard #5591](https://github.com/ossf/scorecard/pull/5591) — Pass the exported GitHub token to Docker in both README examples.
+- [Argus #927](https://github.com/Ray-lea/Argus/pull/927) — Check that translations preserve complete command options.
 
 ## Recent work
 
