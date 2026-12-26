@@ -4,6 +4,14 @@
 
 I build tools to help analysts prioritize alerts and explain security decisions. I’m completing an M.Sc. in Enterprise and IT Security at Hochschule Offenburg in Germany. I hold CEH v13 and am open to junior roles in security operations, security engineering and GRC.
 
+## Would you trust this job offer?
+
+[![ScamShield — five fictional recruiter messages in English and German](https://raw.githubusercontent.com/vedkolambkarterna-ops/vedkolambkarterna-ops.github.io/main/scamshield.jpg)](https://vedkolambkarterna-ops.github.io/scamshield.html)
+
+A recruiter asks you to complete a bank identity check before sending your contract. Is that a normal hiring step? Decide what you would do in five fictional scenarios. Each answer comes with an explanation.
+
+**[Play in English](https://vedkolambkarterna-ops.github.io/scamshield.html) · [Auf Deutsch spielen](https://vedkolambkarterna-ops.github.io/scamshield.html#de)** · [Source and tests](https://github.com/vedkolambkarterna-ops/vedkolambkarterna-ops.github.io#scamshield-challenge)
+
 ## Selected projects
 
 | Code and tests | Interactive example |
